@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Welcome.md",
+                "file": "#S_General/Ideas  Sphynx Scratchpad.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Welcome"
+              "title": "Ideas  Sphynx Scratchpad"
             }
           }
         ]
@@ -41,7 +41,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -157,17 +159,22 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "github-sync:Sync with Remote": false,
+      "bases:Create new base": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
-      "command-palette:Open command palette": false
+      "command-palette:Open command palette": false,
+      "github-sync:Sync with Remote": false
     }
   },
   "active": "1476e708a2f2f0e7",
   "lastOpenFiles": [
+    "#S_General/Ideas  Project Scratchpad.md",
+    "S_Altudo/Altudo {TaskList}  Current.md",
+    "Artifical Intelligence/Scratchpad/Temp note.md",
+    "Welcome.md",
     "S_OutSystems/_resources/Meeting_Notes__08.14.2020.resources/embedded.png",
     "S_OutSystems/_resources/Weekly_Planner.resources/embedded.png",
     "S_OutSystems/_resources/General_OutSystems_Notes.resources/embedded.png",
@@ -178,15 +185,12 @@
     "S_ValTech/_resources/Daily_Notes__04.27.2019.resources/embedded.png",
     "S_ValTech/_resources/Daily_Notes__04.26.2019.resources/embedded.png",
     "S_ValTech/_resources/Daily_Notes__04.29.2019.resources/embedded.png",
-    "S_ValTech/_resources/Daily_Notes__04.30.2019.resources/embedded.png",
     "S_Goals/_Sphynx Enterprise_.md",
     "S_Goals/Goals  2021 (Sphynx).md",
     "#S_General/Ideas  Sphynx Domains.md",
     "S_Altudo/Altudo TaskList - May.md",
-    "#S_General/Ideas  Project Scratchpad.md",
     "#S_General/Ideas  Tax Write-Offs Scratchpad.md",
     "S_Goals/Sphynx Goals  2018.md",
-    "S_Altudo/Altudo {TaskList}  Current.md",
     "S_Altudo/Altudo TaskList - January.md",
     "#S_General/Ideas  Sphynx Scratchpad.md",
     "S_TaskLists/Sphynx {TaskList}.md",
@@ -203,7 +207,6 @@
     "S_OutSystems/Daily Notes  03.09.2020.md",
     "S_OutSystems/Daily Notes  03.10.2020.md",
     "S_ValTech/Daily Notes  04.26.2019.md",
-    "S_ValTech/Daily Notes  04.27.2019.md",
     "#S_General/_resources/Ideas__Tax_Write-Offs_Scratchpad.resources",
     "S_OutSystems/_resources/Meeting_Notes__08.14.2020.resources",
     "S_OutSystems/_resources/General_OutSystems_Notes.resources",
