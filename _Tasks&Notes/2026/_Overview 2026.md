@@ -9,7 +9,7 @@
 	- AI Expertise: Finance 
 - Real Estate & MLO
 
-[[SphynxSoftware Goals & Approach 2027|SphynxSoftware Goals & Approach 2027]]
+[[~SphynxSoftware Goals & Approach 2027|SphynxSoftware Goals & Approach 2027]]
 - Marketplace {ABM}
 	- ABM_LunarLight :: Digital Services/Products
 - Community Social -> Commerce / LIMS -> Sales 
@@ -18,7 +18,7 @@
 - Exchanges -> Currency / Commodity
 - Algorithm Bot -> Market Maker -> HFT
 
-[[Grooverider Fund Goals & Approach 2027|Grooverider Fund Goals & Approach]]
+[[~Grooverider Fund Goals & Approach 2027|Grooverider Fund Goals & Approach]]
 *Creative / ART*
 - Studio (Content Creation) -> Storytelling -> Music -> Movie
 - Art (Painting) -> Collage Art -> Bar
