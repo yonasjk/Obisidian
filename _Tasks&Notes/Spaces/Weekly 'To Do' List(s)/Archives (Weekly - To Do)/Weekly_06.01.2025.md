@@ -1,6 +1,6 @@
 
 **********************************************************************
-*	'Weekly Focus - 05/01/2025’
+*	'Weekly Focus - 06/01/2025’
 **********************************************************************
 Current Tasks:
 
@@ -12,9 +12,9 @@ Current Tasks:
 		4) GRE: Set test date (07/01)
 			1)  Course: Real Estate (yep!)
 	2) Plan vacations (local vs travel)
-		1) Finalize Schedule
-		2) Request PTO
-		3) Arrange Travel
+		1) ~~Finalize Schedule~~
+		2) ~~Request PTO~~
+		3) ~~Arrange Travel~~
 	3) Health
 		1) Research/Find Doctor
 		2) Research/Find Dentist
@@ -24,21 +24,21 @@ Current Tasks:
 		3) Bank of America 
 			1) Personal & Corporate statuses
 		4) Clean up credit
-			1) Acquire CC (United CC)
+				1) Acquire CC (United CC)
 	    5) Setup Trust, Saving Accounts, Research (Allodial Title)
 		6) File Federal Taxes (2023 & 2024)
 			1) Pay Back Taxes (2023 & 2024)
 2) Family / Home
 	- Personal_Vault [Welcome](obsidian://adv-uri?vault=Personal_Vault&filepath=Welcome.md)
 	- NayEl
-		- ~~Visitation (May. 2nd, 3rd, & 4th)~~
-			- ~~Groceries~~
+		- ~~Vacation (June 23rd - 27th)~~
+			- ~~Meal Planning (Groceries)~~
 			- ~~Activities Plan~~
-		- ~~Visitation (May. 23rd, 24th, & 25th)~~
-			- ~~Groceries~~
-			- ~~Activities Plan~~
+		- Vacation (July 28th - Aug 1st)
+			- Meal Planning (Groceries)
+			- Activities Plan
 	- Vehicle
-		- Install Headlights ($200)
+		- Install Headlights ($300)
 		- Vehicle Registration (Cali)
 		- Vehicle Insurance (Cali)
 	- Furniture Refresh
@@ -95,14 +95,16 @@ Current Tasks:
 		- [X] ~~Payment to Public Storage ($400 - *04/01*)~~
 		- [X] ~~Payment to Alta (6K - *04/27*)~~
 		- [X] ~~Payment to Public Storage ($400 - *05/03*)~~
-		- [ ] Payment to Danny (3K <-> 3K)
-		- [ ] Payment to Extra Space Storage ($200 - *06/15*)
-		- [ ] Payment to Alta (15K - *07/01*)
+		- [ ] Payment #1 to Danny (3K <-> 3K)
+		- [x] ~~Payment to Extra Space Storage ($200 - *06/15*)~~
 		- [ ] Payment to Extra Space Storage ($200 - *07/15*)
-		- [ ] Payment to Danny (3K)
+		- [ ] Payment to Alta (15K - *07/25*)
+		- [ ] Payment #2 to Danny (3K)
 		- [ ] Payment to Extra Space Storage ($200 - *08/15*)
-		- [ ] Payment to Yonatan (4.5K)
+		- [ ] Payment to Yonatan (4.5K - 09/15)
+		- [ ] Payment to Extra Space Storage ($200 - *09/15*)
 		- [ ] Payment to Alta (9K)
+		- [ ] Payment #3 to Danny (3K)
 		- [ ] Payment to Mom (8K <-> 7K)
 		- [ ] Payment to Tony (1.5K)
 		- [ ] Payment to Mom (7K)
@@ -112,29 +114,51 @@ Current Tasks:
 		- NayEl: Savings & Education :: 1K/mnth
 		- Home: 60K down; 15K closing; 25K upgrades :: 100K
 8) 'To-Buy' List	
-	1) Buy@Target
-		- [X] 2' Binder
-		- [X] Socks (White)
-		- [X] Dish Soap
-		- [ ] Bathroom Mats
-	2) Buy@Amazon
-		- [X] (Toys) Cars
-		- [X] (Toys) Legos  
-		- [X] Scooter
-		- [x] Olive Oil (Italian)
-		- [ ] Potty Chair
-		- [ ] Dryer Sheets
-		- [ ] Eye Patch
-		- [ ] Bicycle 
+	1) Buy@Personal
+		- [ ] Cologne
+	2) Buy@Parent
+		- [ ] Pajamas
+		- [ ] Shoes
+		- [ ] Lovevery Reading Skills Set ($450)
+		- [ ] (Bicycle) Guardian 20" ($319) ([url](https://guardianbikes.com/products/20-inch-large-bike?variant=40912979787869))
+		- [ ] (Bicycle) Guardian Helmet ($49)
+		- [ ] (Bicycle) Guardian Training Wheels ($39)
+		- [ ] (Bicycle) LED Bike Lights ($19)
 	3) Buy@Home
 		- [x] Coffee Table
-		- [ ] Sofa (Custom Sofa Co.)
+		- [x] ~~Dining Table (Bistro)~~
+		- [ ] *High (Ezra) Chairs ($900)
+		- [ ] Sofa (Custom Sofa Co.) ($2,000)
 		- [ ] Living Room Carpet
-		- [ ] Dining Table (Bistro)
+		- [ ] Paintings
 		- [ ] Record Shelves
-		- [ ] High (Ezra) Chairs
-		- [ ] Flower Pots
-		
+		- [ ] Flower Pots & Plants
+	4) Buy@Picnic
+		- [ ] BBQ Grill
+		- [ ] Picnic Blanket
+		- [ ] Tent Stakes
+		- [ ] Chairs
+		- [ ] Portable Chairs
+		- [ ] Umbrellas
+		- [ ] Tote / Basket
+		- [ ] Cooler
+		- [ ] Tumblers (Falcon Enamelware - [url](https://us.falconenamelware.com/collections/all/products/tumblers?variant=44069854937390) )
+		- [ ] Mosquito Repellant (Bug Zapper)
+		- [ ] Portable Fan ([url](https://www.amazon.com/JISULIFE-Handheld-Fan-Rechargeable-Makeup%EF%BC%88Gray%EF%BC%89/dp/B0F6LG6G9N/ref=sr_1_1_sspa?c=ts&dib=eyJ2IjoiMSJ9.8A7FLDbhiBPIVqEi5lM5xTzhs9tsqdWXkIfEoa4Y9AriuhAPbIHvLCzZOWCVoS3hGFRhZfoJi7nK1NNIRiqtpJ9p7Aj_R6JRpBLWBZ_77OVRhJccxY9uWr1g-t5EaNg1Iu7P6V0Snn251GAKKpwZGe6Lo6EFyBMXUDkTsbOK4wSyCbbWadirmXryuz2gpf0oaXXhN-dXRawcdxb7T34LnZRqx0UY_h47-6LjoKNX7vAb4sBZGKMJjU-ZiImtw0R_oVOn8ZJ-M92WYTE4S-B1km_gYiatxi1dQYzVjrMqipg.gWD_xi79uQT5V858obuZC8N7MMhcpdk5A5N0fbBZNYg&dib_tag=se&keywords=Personal%2BFans&qid=1750905672&s=home-garden&sr=1-1-spons&ts_id=3303867011&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1))
+	5) Buy@Fitness
+		1) Pick Sports! Balance! Enjoy! --- Calisthenics, Marathon, Tennis
+		2) Cardio, cardio, cardio
+	6) Buy@Amazon
+		- [ ] (Toys) STEM
+		- [ ] (Toys) Board Games
+		- [ ] (Toys) Cars
+		- [ ] (Toys) Legos
+	7) Buy@Target
+		- [ ] Dishwashing Soap
+		- [ ] Hair Clippers (Remington)
+		- [ ] 
+
+
 **********************************************************************
 
 

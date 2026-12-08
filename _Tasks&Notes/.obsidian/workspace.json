@@ -8,20 +8,38 @@
         "type": "tabs",
         "children": [
           {
-            "id": "87e279483641b3ff",
+            "id": "5b221a88ce1e7fee",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Yonas_MindMap_1.canvas",
+                "viewState": {
+                  "x": -25,
+                  "y": -545,
+                  "zoom": -0.7718046154615261
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "Yonas_MindMap_1"
+            }
+          },
+          {
+            "id": "01d8ca136868fc87",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Spaces/Weekly 'To Do' List(s)/Weekly_05.01.2025.md",
+                "file": "2027/Task Test Note.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Weekly_05.01.2025"
+              "title": "Task Test Note"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -41,7 +59,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -78,8 +98,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 248.5
   },
   "right": {
     "id": "aa268bd40990c1d5",
@@ -148,6 +167,30 @@
               "icon": "lucide-list",
               "title": "Outline"
             }
+          },
+          {
+            "id": "2cdbef1a7975d66a",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "d598c0ef70e317c3",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
           }
         ]
       }
@@ -158,39 +201,49 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "github-sync:Sync with Remote": false,
+      "obsidian-git:Open Git source control": false,
+      "bases:Create new base": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
-      "command-palette:Open command palette": false
+      "command-palette:Open command palette": false,
+      "github-sync:Sync with Remote": false,
+      "templater-obsidian:Templater": false
     }
   },
-  "active": "87e279483641b3ff",
+  "active": "01d8ca136868fc87",
   "lastOpenFiles": [
-    "Spaces/Daily 'ToDo' List(s)/Daily Rhythm.md",
-    "Spaces/Weekly 'To Do' List(s)/Weekly_05.01.2025.md",
-    "Spaces/Weekly 'To Do' List(s)/Archives (Weekly - To Do)/Weekly_10.07.2024.md",
-    "2025/Professional Goals & Approach.md",
-    "2025/Y5 Fund Goals & Approach.md",
-    "2025/SphynxSoftware Goals & Approach.md",
-    "Visitation (May. 2nd, 3rd, & 4th).md",
+    "Yonas_MindMap_1.canvas",
+    "Untitled.base",
+    "2027/Task Test Note.md",
+    "2027/SphynxSoftware Goals & Approach 2027.md",
+    "2027/Professional Goals & Approach 2027.md",
+    "2027/Grooverider Fund Goals & Approach 2027.md",
+    "2027/_Overview 2027.md",
+    "2026/_Overview 2026.md",
     "2025/_Overview 2025.md",
-    "2025/Grooverider Fund Goals & Approach.md",
-    "_Tasks&Notes/Name Your Goals!.md",
-    "_Tasks&Notes/Fatherhood  2024.md",
-    "_Tasks&Notes/Affirmations  2024.md",
+    "2025/Professional Goals & Approach 2025.md",
+    "2026/Professional Goals & Approach 2026.md",
+    "2025/SphynxSoftware Goals & Approach.md",
+    "2026/Y5 Fund Goals & Approach.md",
+    "2027/Y5 Fund Goals & Approach.md",
+    "2025/Y5 Fund Goals & Approach.md",
     "2024/Professional Goals & Approach.md",
-    "2024/_Overview 2024.md",
+    "2025/Grooverider Fund Goals & Approach.md",
     "2024/Y5 Fund Goals & Approach.md",
-    "2024/_Overview 2025.md",
-    "2025/_Overview 2024.md",
-    "2025",
-    "2024/Grooverider Fund Goals & Approach.md",
     "2024/SphynxSoftware Goals & Approach.md",
-    "Home.md",
-    "Spaces/Weekly 'To Do' List(s)/Archives (Weekly - To Do)/Weekly_04.01.2025.md",
-    "Spaces/Weekly 'To Do' List(s)/Archives (Weekly - To Do)/Weekly_01.01.2025.md"
+    "2024/Grooverider Fund Goals & Approach.md",
+    "Spaces/Daily 'ToDo' List(s)/Archives (Daily - To Do)/Daily_09.17.2024.md",
+    "2024/_Overview 2024.md",
+    "Spaces/Weekly 'To Do' List(s)/Weekly_01.01.2026.md",
+    "Spaces/Weekly 'To Do' List(s)/Archives (Weekly - To Do)/Weekly 'ToDo' Archives.md",
+    "Spaces/Daily 'ToDo' List(s)/Guitar Training Protocol.md",
+    "Principles/12 Universal Laws - The Ultimate Guide of Life and How to Apply Them.md",
+    "Principles/7 Stoic Mantras That Will Change Your Life.md",
+    "2027",
+    "2026",
+    "2025"
   ]
 }

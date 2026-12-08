@@ -1,4 +1,11 @@
 [
   "github-sync",
-  "obsidian-advanced-uri"
+  "obsidian-advanced-uri",
+  "canvas-mindmap",
+  "dataview",
+  "periodic-notes",
+  "obsidian-tasks-plugin",
+  "templater-obsidian",
+  "calendar",
+  "obsidian-git"
 ]

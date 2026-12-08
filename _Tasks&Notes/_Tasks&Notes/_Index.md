@@ -1,8 +1,8 @@
 
 ---
-[[Affirmations  2024]]
-[[Claim It!  2024]]
-[[Fatherhood  2024]]
+[[Affirmations  2026]]
+[[Claim It!  2026]]]]
+[[Fatherhood  2026]]
 [[Name Your Goals!]]
 
 ---

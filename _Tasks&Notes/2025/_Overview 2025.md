@@ -1,6 +1,6 @@
 
 ************************************************************
-[[2025/Professional Goals & Approach|Professional Goals & Approach]]
+[[Professional Goals & Approach 2025|Professional Goals & Approach 2025]]
 - PGP-AI -> GRE -> MSc (AI/ML)
 - Sales -> Storyteller
 - AI Consulting -> Service -> Data
