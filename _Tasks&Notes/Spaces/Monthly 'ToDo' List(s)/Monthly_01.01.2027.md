@@ -1,28 +1,34 @@
 
 *********************************************************************
-*	'Weekly Focus - 01/01/2026’
+*	'Monthly Focus - 01/01/2027’
 *********************************************************************
 Current Tasks:
 
 1) Personal
-	1) Education / Prep
-		1) GRE: complete YouTube (x2) reviews
-			1) Complete prep books (x3)
-			2) GRE: complete 5 lb testing book
-			3) GRE: Set test date (07/01)
-			4) Course: Real Estate (yep!)
+	1) Career Growth 
+			- [ ] Register for University of Texas MSAI [https://cdso.utexas.edu/msai]() ⏫ 
+				- Note: *Deadline is 12/15/2026!* 
 	2) Adventure (local vs travel)
-		1) Travel (Local)
-			1) ~~Birthday?~~ Hiking? 
-		2) Travel (International)
-		3) Travel (Personal)
-			1) Adventure
-			2) Holidays
+		1) Travel (Ideas)
+			1) Top 3 Nightclubs
+			2) Top 3 Soccer Teams
+			3) Top 3 Destinations
+			4) Top 3 Dance Festivals
 	3) Health
-		1) ~~Research/Find Doctor~~
-			1) ~~Dr. research continues!...~~
-		2) Research/Find Dentist
-			1) Dentist research continues!...
+		1) **Diabetes:** agree on an A1c target with your doctor and check it every 3 months.
+			- [ ] Establish A1C target! ⏫ 
+			- [ ] Annual Eye Exam ⏬ 
+			- [ ] Annual Foot Check ⏬ 
+		2) **Baseline:** finish your full annual labs in Q1, so every other goal has a starting number. 
+			- [ ] Labs/Bloodwork ⏫ 
+		3) **Sleep:** aim for 7 hours, 5 nights a week. 
+			- [ ] Ask your doctor about CBT-I, the first-line treatment for insomnia, 
+			- [ ] Inquire about sleep apnea screen, which is common alongside diabetes.
+		4) **Energy and hormones:** ask for a morning testosterone and thyroid test with your labs before trying any fix. 
+		5) **Age 50+ screenings:** colonoscopy if you're due, a talk about PSA (prostate screening), blood pressure, cholesterol, and the shingles vaccine.
+		6) **Movement:** 150 minutes a week plus strength training twice a week. This also helps blood sugar, sleep and energy. 
+		7) **Dental:** finish the implant work. Pick a month you want it done by. 
+		8) **NayEl:** a pediatrician and pediatric dentist, with checkups booked.
 	4) Financial
 		1) Hustle: 3K/mnth
 		2) Begin personal hustles
@@ -33,7 +39,7 @@ Current Tasks:
 	    5) Setup Trust, Saving Accounts, Research (Allodial Title)
 		6) File Federal Taxes (2023 & 2024)
 			1) Pay Back Taxes (2023 & 2024)
-2) Family / Home
+3) Family / Home
 	- Personal_Vault [Welcome](obsidian://adv-uri?vault=Personal_Vault&filepath=Welcome.md)
 	- ~~NayEl~~
 		- ~~Vacation (June 29th - July 3rd)~~
@@ -53,12 +59,12 @@ Current Tasks:
 	- Identify open bills
 		- Identify/Pay IRS back taxes
 		- Identify/Pay parking tickets
-3) Fitness
+4) Fitness
 	 - [ ] Pick Sports! Balance! Enjoy! 
 		- [ ] Calisthenics, Marathon, Tennis, Swimming
 			- [x] Cardio (5K), cardio, (5K), cardio (5K)
 		- [ ] Pick Activities! Balance! Enjoy! 
-4) SphynxSoftware
+5) SphynxSoftware
 	- Sphynx_Vault [Welcome](obsidian://adv-uri?vault=Sphynx_Vault&filepath=Welcome.md)
 	- HAP application (SMB)
 		- Review PPP status
@@ -75,12 +81,12 @@ Current Tasks:
 	- Acquire seed funding for Sphynx projects (x10) ....
 	- Contact Pure Logics! 
 	- Contact ClimaGuard!
-5) Grooverider
+6) Grooverider
 	- Grooverider_Vault [Welcome](obsidian://adv-uri?vault=Grooverider_Vault&filepath=Welcome.md)
 	- Kick-Off: Re-visit project list & refine, select direction (products, services)
 	- Create movie (AI usage)
 	- Create art (AI integration)
-6) Fatherhood
+7) Fatherhood
 	- Read (purchased) books
 	- Read Autism literature (Notebook LM)
 	- Acquire CPR Training
@@ -88,32 +94,23 @@ Current Tasks:
 *********************************************************************
 7) Financial Approach
 	1) Payment Schedule (Prioritized)
-		- [x] NYE: Payment to Alta (6K - *01/01*)
-		- [x] NYE: Payment to Achieve (1K - *01/01*)
-		- [x] NYE: Payment to YMCA (1K - *01/01*)
-		- [x] NYE: Payment to Microsoft (1K - *01/02*)
-		- [x] Payment to Extra Space Storage ($250 - *01/15*)
-		- [x] Payment to Adobe ($800 - *01/19*)
-		- [x] Payment to AAA ($200 - *01/24*)
-		- [x] Payment to Clear ($209 - *01/28*)
-		- [x] Payment to Achieve (1K - *02/01*) 
-		- [x] Payment to Extra Space Storage ($250 - *02/15*)
-		- [x] Payment to Alta (6K - *02/20*)
-		- [x] Payment to Achieve (1K - *02/26*) 
-		- [x] Payment to Extra Space Storage ($250 - *03/15*)
-		- [x] Payment to Alta (6K - *04/01*)
-		- [x] Payment to Achieve (1K - *04/01*)
-		- [x] Payment to Extra Space Storage ($250 - *04/15*)
-		- [x] Payment to Achieve (1K - *05/01*)
-		- [ ] Payment to Extra Space Storage ($250 - *05/15*)
-		- [ ] Payment to Achieve (5K - *06/01*)
-		- [ ] Payment to Extra Space Storage ($250 - *06/15*)
-		- [ ] Payment to Achieve (5K - *07/01*)
+		- [ ] NYE: Payment to Achieve (6K - *01/01*)
+		- [ ] NYE: Payment to YMCA (1K - *01/01*)
+		- [ ] NYE: Payment to Microsoft (1K - *01/02*)
+		- [ ] Payment to Extra Space Storage ($350 - *01/15*)
+		- [ ] Payment to Adobe ($800 - *01/19*)
+		- [ ] Payment to AAA ($100 - *02/01)
+		- [ ] Payment to Clear ($209 - *01/28*)
+		- [ ] Payment to Alta (9K - *02/01*)
+		- [ ] Payment to Achieve (1K - *02/01*)
+		- [ ] Payment to Extra Space Storage ($350 - *02/15*)
+		- [ ] Payment to Achieve (1K - *03/01*) 
+		- [ ] Payment to Extra Space Storage ($350 - *03/15*)
 	2) Savings Approach (Prioritized) 
 		- [ ] Home: Finalize (Alta Waverly) rent obligation :: 45K
 		- [ ] Safety: 6 months of living expenses :: 60K
 		- [ ] NayEl: Savings & Education :: 1K/mnth
-		- [ ] Home: 60K down; 15K closing; 25K upgrades :: 100K
+		- [ ] Home: 50K down; 25K closing; 25K upgrades :: 100K
 8) 'To-Buy' List	 
 	1) Buy@Personal
 		- [x] Jeans: Levi's
