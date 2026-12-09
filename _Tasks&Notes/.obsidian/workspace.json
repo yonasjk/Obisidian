@@ -209,15 +209,15 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "github-sync:Sync with Remote": false,
       "templater-obsidian:Templater": false
     }
   },
   "active": "01d8ca136868fc87",
   "lastOpenFiles": [
-    "2027/_Overview 2027.md",
-    "Spaces/Monthly 'ToDo' List(s)/Monthly_01.01.2027.md",
     "Untitled.base",
+    "Spaces/Monthly 'ToDo' List(s)/Monthly_01.01.2027.md",
+    "Yonas_MindMap_1.canvas",
+    "2027/_Overview 2027.md",
     "2027/Visualization (Form).md",
     "2027/Name Your Goals!.md",
     "2027/I am ....md",
@@ -237,7 +237,6 @@
     "_Tasks&Notes/To Do  Current.md",
     "_Tasks&Notes/Claim It!  2026.md",
     "_Tasks&Notes/Affirmations  2026.md",
-    "Yonas_MindMap_1.canvas",
     "2026/_Overview 2026.md",
     "2025/_Overview 2025.md",
     "2025/Professional Goals & Approach 2025.md",
